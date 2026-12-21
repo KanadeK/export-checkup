@@ -7,7 +7,7 @@
 [![CI](https://github.com/KanadeK/export-checkup/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/export-checkup/actions/workflows/ci.yml)
 [![Security](https://github.com/KanadeK/export-checkup/actions/workflows/security.yml/badge.svg)](https://github.com/KanadeK/export-checkup/actions/workflows/security.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/export-checkup)](https://github.com/KanadeK/export-checkup/releases/latest)
-[![License: MIT](https://img.shields.io/badge/license-MIT-116a55.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **Audit Google Takeout and Instagram exports before deleting an account or replacing an older backup.** Export Checkup is a zero-upload Rust CLI that reads directories and multipart ZIPs, verifies every byte it can reach, resolves provider-specific references, compares export runs, and writes deterministic JSON plus self-contained HTML receipts.
 
@@ -148,4 +148,4 @@ See [docs/research.md](docs/research.md) for the dated competitor search and why
 
 ## License
 
-[MIT](LICENSE). Export Checkup is independent software and is not affiliated with Google or Meta.
+[MITNC-1.0](LICENSE). Export Checkup is independent software and is not affiliated with Google or Meta.

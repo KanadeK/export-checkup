@@ -102,4 +102,4 @@ powershell -ExecutionPolicy Bypass -File scripts/verify.ps1
 - v0.1 支持通用 ZIP/目录、Google Photos 侧车和 Instagram JSON 消息导出。
 - 项目与 Google、Meta 无隶属或背书关系。
 
-更多架构、限制、适配器扩展方式和逐项修复见 `docs/`。项目使用 [MIT](LICENSE) 许可证。
+更多架构、限制、适配器扩展方式和逐项修复见 `docs/`。项目使用 [MITNC-1.0](LICENSE) 许可证。
